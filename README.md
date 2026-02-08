@@ -1,4 +1,9 @@
-## Hi there 👋
+# Hi I'm Nico
+
+## 🗺 Route
+At the moment I'm studying CS. 
+Also doing some simple projects like an integrated app to promote eco-friendly fashion and facilitate a stunning style to those who don't know (like me🤔).
+Learning about cybersecurity.
 
 <!--
 **ngarciafle/ngarciafle** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
